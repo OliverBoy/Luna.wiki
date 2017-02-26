@@ -3,4 +3,4 @@
 Here you can find tutorials and other things related to Luna.
 Please don't ask questions, here go to the [issues](https://github.com/OliverBoy/Luna/issues) page.
 
-Contents Page - I'll update this with a link once I make some pages.
+If you want to find the contents page, it's on the right next to this page.
